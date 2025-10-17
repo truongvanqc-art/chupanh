@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chụp ảnh và hiển thị giá vàng</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>📸 Chụp ảnh và chèn giá vàng</h2>
+
+  <div class="input-area">
+    <label>Ngày:</label>
+    <input type="text" id="date" readonly>
+
+    <label>Giá mua vào:</label>
+    <input type="text" id="buy" placeholder="74,000,000">
+
+    <label>Giá bán ra:</label>
+    <input type="text" id="sell" placeholder="74,500,000">
+  </div>
+
+  <video id="camera" autoplay playsinline></video>
+  <button id="capture">📷 Chụp ảnh</button>
+
+  <canvas id="canvas"></canvas>
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
